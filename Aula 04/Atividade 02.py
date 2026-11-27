@@ -1,0 +1,10 @@
+usuario={
+"nome":"rafael",
+"idade":25,
+"cidade":"itatiba",
+"email":"rafaelsantos@gmail.com",
+}
+print(usuario["nome"])
+print(usuario["idade"])
+print(usuario["cidade"])
+print(usuario["email"])
